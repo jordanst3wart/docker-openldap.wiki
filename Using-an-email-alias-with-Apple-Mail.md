@@ -11,4 +11,7 @@ My Instructions:
 - select that as the default
 
 Images:
- 
+![preferences](/images/preferences.jpg)
+![Accounts Tab](/images/accounts_tab.jpg)
+![email address dropdown](/images/email_address_dropdown.jpg)
+![another entry](/images/add_another_entry.jpg)
