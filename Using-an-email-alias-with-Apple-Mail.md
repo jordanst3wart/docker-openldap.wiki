@@ -10,7 +10,7 @@ https://support.apple.com/kb/PH19136?locale=en_US
 - add another entry (Full Name, and email) [image](#add-another-entry)
 - select that as the default 
 
-###Images:
+### Images:
 
 #### Preferences
 
