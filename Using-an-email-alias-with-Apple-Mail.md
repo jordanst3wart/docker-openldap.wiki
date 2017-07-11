@@ -1,7 +1,7 @@
 Apples instructions are here:
 https://support.apple.com/kb/PH19136?locale=en_US
-
-My Instructions:
+[back to instructions](#my-instructions)
+### My Instructions:
 - Open Mail 
 - Click Mail > Preferences [image](#preferences)
 - Click the Accounts tab [image](#acounts-tab)
@@ -12,18 +12,18 @@ My Instructions:
 
 Images:
 
-#### Preferences
+#### Preferences [back to instructions](#my-instructions)
 
 ![preferences](/jordanst3wart/docker-openldap/wiki/images/preferences.jpg)
 
-#### Accounts tab
+#### Accounts tab [back to instructions](#my-instructions)
 
 ![Accounts Tab](/jordanst3wart/docker-openldap/wiki/images/accounts_tab.jpg)
 
-#### Email Address dropdown
+#### Email Address dropdown [back to instructions](#my-instructions)
 
 ![email address dropdown](/jordanst3wart/docker-openldap/wiki/images/email_address_dropdown.jpg)
 
-#### Add another entry
+#### Add another entry [back to instructions](#my-instructions)
 
 ![another entry](/jordanst3wart/docker-openldap/wiki/images/add_another_entry.jpg)
