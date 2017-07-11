@@ -12,6 +12,6 @@ My Instructions:
 
 Images:
 ![preferences](/jordanst3wart/docker-openldap/wiki/images/preferences.jpg)
-![Accounts Tab](/images/accounts_tab.jpg)
-![email address dropdown](/images/email_address_dropdown.jpg)
-![another entry](/images/add_another_entry.jpg)
+![Accounts Tab](/jordanst3wart/docker-openldap/wiki/images/accounts_tab.jpg)
+![email address dropdown](/jordanst3wart/docker-openldap/wiki/images/email_address_dropdown.jpg)
+![another entry](/jordanst3wart/docker-openldap/wiki/images/add_another_entry.jpg)
