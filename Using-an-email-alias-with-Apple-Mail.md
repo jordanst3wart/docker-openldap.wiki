@@ -11,7 +11,9 @@ My Instructions:
 - select that as the default
 
 Images:
+
 ####Preferences
+
 ![preferences](/jordanst3wart/docker-openldap/wiki/images/preferences.jpg)
 ![Accounts Tab](/jordanst3wart/docker-openldap/wiki/images/accounts_tab.jpg)
 ![email address dropdown](/jordanst3wart/docker-openldap/wiki/images/email_address_dropdown.jpg)
