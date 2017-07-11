@@ -1,6 +1,7 @@
 Apples instructions are here:
 https://support.apple.com/kb/PH19136?locale=en_US
 
+My Instructions:
 - Open Mail 
 - Click Mail > Preferecnes
 - Click the Accounts tab
