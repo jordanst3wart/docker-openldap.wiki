@@ -12,7 +12,7 @@ My Instructions:
 
 Images:
 
-####Preferences
+#### Preferences
 
 ![preferences](/jordanst3wart/docker-openldap/wiki/images/preferences.jpg)
 ![Accounts Tab](/jordanst3wart/docker-openldap/wiki/images/accounts_tab.jpg)
