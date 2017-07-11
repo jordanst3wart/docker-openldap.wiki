@@ -4,7 +4,7 @@ https://support.apple.com/kb/PH19136?locale=en_US
 ### My Instructions:
 - Open Mail 
 - Click Mail > Preferences [image](#preferences)
-- Click the Accounts tab [image](#acounts-tab)
+- Click the Accounts tab [image](#accounts-tab)
 - Click your capsi.com.au email account
 - Click Email Address dropdown > Edit Email Addresses [image](#email-address-dropdown)
 - add another entry (Full Name, and email) [image](#add-another-entry)
